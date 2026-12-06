@@ -11,7 +11,7 @@ import reports
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Schedule reports and inspect deliveries.")
+    parser = argparse.ArgumentParser(description="Schedule reports and inspect their deliveries.")
     parser.add_argument("--db", default="reports.sqlite")
     commands = parser.add_subparsers(required=True, dest="command")
     schedule = commands.add_parser("schedule")
